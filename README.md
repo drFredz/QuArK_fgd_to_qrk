@@ -41,14 +41,6 @@ The script generates:
 
     KPEntities.qrk
 
-Notes
-
-- Brush entities are generated with t_triggerpoly=!
-- Point entities are generated with origin = "0 0 0"
-- Single-model studio() definitions are converted to mdl
-- Multi-model studio() definitions are converted to a model selection list
-- Some QuArK-specific features cannot be inferred from FGD files and may require manual editing
-
 Tested With
 
 - QuArK 6.6
